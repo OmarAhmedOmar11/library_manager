@@ -1,0 +1,9 @@
+2026-07-25 10:30:53,756 - INFO - Added Book 'Python Programming' with id 1
+2026-07-25 11:10:16,018 - INFO - Exported 1 items to library_export.csv
+2026-07-25 16:14:21,800 - INFO - Added Ebook 'Dune' with id 2
+2026-07-25 16:15:19,875 - INFO - Added Magazine 'marvel comics' with id 3
+2026-07-25 18:53:23,095 - INFO - Added Book 'cpp' with id 4
+2026-07-25 18:53:46,783 - INFO - Item 1 borrowed by mohamed, due 2026-08-08
+2026-07-25 18:54:17,039 - INFO - Exported 4 items to library_export.csv
+2026-07-25 18:54:45,910 - INFO - Item 1 returned
+2026-07-25 18:55:27,669 - INFO - Exported 4 items to library_export.csv

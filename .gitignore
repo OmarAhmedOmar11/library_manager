@@ -1,0 +1,5 @@
+__pycache__/
+   *.pyc
+   library.db
+   library.log
+   library_export.csv
